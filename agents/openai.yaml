@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prototype Aesthetic Guide"
+  short_description: "根据产品类型和验证阶段生成可信可用的原型美学策略与检查清单"
+  default_prompt: "Use Prototype Aesthetic Guide to design or review a digital product prototype with type-specific aesthetic rules."
